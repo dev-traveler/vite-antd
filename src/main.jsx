@@ -1,12 +1,13 @@
-import React from 'react'
 import ReactDOM from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
 import { ConfigProvider } from 'antd'
 import App from './App'
 import { GlobalStyle } from './styles'
 
+const jsxUsedReferences = [BrowserRouter, ConfigProvider, App, GlobalStyle]
+
 ReactDOM.createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
+  <>
     <ConfigProvider
       theme={{
         token: {
@@ -20,5 +21,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <App />
       </BrowserRouter>
     </ConfigProvider>
-  </React.StrictMode>,
+  </>,
 )
+
+void jsxUsedReferences

@@ -1,6 +1,9 @@
 import { Button, Card, Form, Input, Switch, Typography } from 'antd'
 
+const jsxUsedReferences = [Button, Card, Form, Input, Switch, Typography]
+
 function SettingsPage() {
+  void jsxUsedReferences
   return (
     <>
       <Typography.Title level={3}>설정</Typography.Title>

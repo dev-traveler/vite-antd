@@ -52,7 +52,29 @@ const menuItems = [
   { key: '/settings', label: <Link to="/settings">설정</Link>, icon: <SettingOutlined /> },
 ]
 
+const jsxUsedReferences = [
+  Menu,
+  Typography,
+  Badge,
+  AppstoreOutlined,
+  HomeOutlined,
+  BarChartOutlined,
+  SettingOutlined,
+  Link,
+  Route,
+  Routes,
+  OverviewPage,
+  AnalyticsPage,
+  SettingsPage,
+  AppLayout,
+  StyledSider,
+  Brand,
+  StyledHeader,
+  MainContent,
+]
+
 function App() {
+  void jsxUsedReferences
   const location = useLocation()
 
   return (

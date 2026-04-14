@@ -1,5 +1,7 @@
 import { Card, Col, List, Row, Typography } from 'antd'
 
+const jsxUsedReferences = [Card, Col, List, Row, Typography]
+
 const topPages = [
   '랜딩 페이지',
   '상품 목록',
@@ -9,6 +11,7 @@ const topPages = [
 ]
 
 function AnalyticsPage() {
+  void jsxUsedReferences
   return (
     <>
       <Typography.Title level={3}>분석</Typography.Title>

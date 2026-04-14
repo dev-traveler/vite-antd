@@ -1,6 +1,9 @@
 import { Card, Col, Progress, Row, Statistic, Typography } from 'antd'
 
+const jsxUsedReferences = [Card, Col, Progress, Row, Statistic, Typography]
+
 function OverviewPage() {
+  void jsxUsedReferences
   return (
     <>
       <Typography.Title level={3}>대시보드 개요</Typography.Title>
